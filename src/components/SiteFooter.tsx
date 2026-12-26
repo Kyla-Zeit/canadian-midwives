@@ -73,7 +73,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-clay-foreground/15 pt-6 text-xs text-clay-foreground/70 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Canadian Association of Midwives. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Canadian Association of Midwives. All rights reserved. Independent portfolio redesign concept — not affiliated with or endorsed by CAM.</p>
           <p className="font-serif italic text-clay-foreground/80">
             Caring for those who care.
           </p>

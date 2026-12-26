@@ -1,8 +1,10 @@
 # Canadian Association of Midwives Redesign
 
-This project is a complete React + Vite website redesign for the Canadian Association of Midwives, featuring a polished modern UI, responsive layouts, and a content structure built around public information, programs, news, jobs, and member access. The site is optimized for both desktop and mobile, with careful attention to visual hierarchy, smooth interactions, and a professional nonprofit-style presentation. The application is structured using reusable React components for maintainability and scalability.
+This project is an independent portfolio redesign concept for the Canadian Association of Midwives (CAM), built with React and Vite, featuring a polished modern UI, responsive layouts, and a content structure built around public information, programs, news, jobs, and member access. The site is optimized for both desktop and mobile, with careful attention to visual hierarchy, smooth interactions, and a professional nonprofit-style presentation. The application is structured using reusable React components for maintainability and scalability.
 
-👉 **[View Live Site](https://kyla-zeit.github.io/canadian-midwives)**
+👉 **[View the live demo](https://kyla-zeit.github.io/canadian-midwives/)**
+
+> **Portfolio concept:** This repository is not affiliated with, endorsed by, or maintained by the Canadian Association of Midwives. It is a front-end redesign prototype created for portfolio demonstration, and its content is not an official or current CAM publication. Member login, jobs, events, and contact pages are front-end demonstrations with no backend behind them.
 
 ---
 
@@ -62,6 +64,22 @@ src/
 
 ---
 
+## 🛠️ Run locally
+
+```bash
+git clone https://github.com/Kyla-Zeit/canadian-midwives.git
+cd canadian-midwives
+npm install
+npm run dev
+```
+
+Then open the local URL Vite prints, normally `http://localhost:5173`. Note that `vite.config.ts` sets the base path to `/canadian-midwives/` for GitHub Pages.
+
 ## 🌐 Deployment
-Deployed using **GitHub Pages**.  
+
+Deployed to **GitHub Pages** by `.github/workflows/deploy.yml` on every push to `main`.
 Access it here → https://kyla-zeit.github.io/canadian-midwives/
+
+## Licence
+
+No licence file is included, so no licence to reuse this code is granted.
